@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<!-- saved from url=(0048)https://nxtpage004-3www.shree250502.workers.dev/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mParivahan App – Ministry of Road Transport &amp; Highways</title>
+  <meta name="description" content="Download the mParivahan mobile application to access vehicle details, driving licence services, and challan information digitally.">
+
+  <style>
+    :root {
+      --primary: #0b4fa3;
+      --primary-dark: #07356e;
+      --accent-soft: #eef4ff;
+      --saffron: #ff9933;
+      --india-green: #138808;
+      --dark: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.5;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: url("https://play-lh.googleusercontent.com/7Ddr_L-nxrzbMjoXVhGpO9MMdImXfvg5UAjZv_9VjjZZ4L9qdMzwXZZbwbfan-WUWD0=w5120-h2880-rw") center / cover no-repeat;
+      opacity: 0.05;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    /* Official White Govt Masthead */
+    .gov-masthead {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .gov-strip {
+      background: #f8fafc;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 5px 16px;
+      font-size: 11.5px;
+      color: #334155;
+      font-weight: 500;
+    }
+
+    .gov-strip-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .masthead-main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .ministry-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .ministry-brand img {
+      height: 46px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .ministry-title {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ministry-title .gov-hi {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.01em;
+    }
+
+    .ministry-title .gov-en {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--dark);
+      line-height: 1.25;
+    }
+
+    .partner-logos {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .partner-logos img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .partner-divider {
+      width: 1px;
+      height: 28px;
+      background: #cbd5e1;
+    }
+
+    /* Tricolor Accent Line */
+    .tricolor-bar {
+      height: 3px;
+      background: linear-gradient(
+        90deg,
+        var(--saffron) 0%,
+        var(--saffron) 33.3%,
+        #ffffff 33.3%,
+        #ffffff 66.6%,
+        var(--india-green) 66.6%,
+        var(--india-green) 100%
+      );
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #ffffff;
+      padding: 26px 16px 30px;
+      position: relative;
+    }
+
+    .hero-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1 1 320px;
+      max-width: 610px;
+    }
+
+    .portal-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 3px;
+      margin-bottom: 10px;
+      letter-spacing: 0.02em;
+    }
+
+    .hero h1 {
+      font-size: clamp(24px, 5vw, 30px);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.92);
+      margin-bottom: 14px;
+    }
+
+    .meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .meta-tag {
+      font-size: 12px;
+      color: #e2e8f0;
+      background: rgba(7, 53, 110, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 4px 10px;
+      border-radius: 3px;
+    }
+
+    .hero-action {
+      flex: 0 0 auto;
+    }
+
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 46px;
+      background: #ffffff;
+      color: var(--primary-dark);
+      text-decoration: none;
+      padding: 0 24px;
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 4px;
+      border: 1px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.16);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-download:hover,
+    .btn-download:focus-visible {
+      background: var(--accent-soft);
+    }
+
+    .btn-download:active {
+      transform: translateY(1px);
+    }
+
+    .btn-download svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 960px;
+      margin: 18px auto 0;
+      padding: 0 14px;
+    }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      border-radius: 4px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    .panel h2 {
+      color: var(--primary-dark);
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .service-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid var(--primary);
+      border-radius: 4px;
+      padding: 14px;
+    }
+
+    .service-item h3 {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 4px;
+    }
+
+    .service-item p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Direct Download Strip */
+    .download-strip {
+      background: var(--card);
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid var(--primary);
+      border-radius: 4px;
+      padding: 16px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .download-strip-text {
+      flex: 1 1 220px;
+    }
+
+    .download-strip h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 3px;
+    }
+
+    .download-strip p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .download-strip .btn-download {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+      box-shadow: none;
+    }
+
+    .download-strip .btn-download:hover,
+    .download-strip .btn-download:focus-visible {
+      background: var(--primary-dark);
+      border-color: var(--primary-dark);
+    }
+
+    /* Footer */
+    footer {
+      max-width: 960px;
+      margin: 18px auto 0;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding: 14px 14px 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Mobile Breakpoints */
+    @media (max-width: 640px) {
+      .gov-strip {
+        padding: 5px 12px;
+        font-size: 11px;
+      }
+
+      .masthead-main {
+        padding: 10px 12px;
+        gap: 10px;
+      }
+
+      .ministry-brand img {
+        height: 40px;
+      }
+
+      .ministry-title .gov-en {
+        font-size: 13.5px;
+      }
+
+      .partner-logos {
+        width: 100%;
+        justify-content: flex-start;
+        padding-top: 8px;
+        border-top: 1px solid #f1f5f9;
+        gap: 14px;
+      }
+
+      .partner-logos img {
+        height: 30px;
+      }
+
+      .hero {
+        padding: 20px 14px 22px;
+      }
+
+      .hero-inner {
+        display: block;
+      }
+
+      .hero-text {
+        margin-bottom: 16px;
+      }
+
+      .hero-action {
+        width: 100%;
+      }
+
+      .btn-download {
+        display: flex;
+        width: 100%;
+      }
+
+      .container {
+        margin-top: 14px;
+        padding: 0 12px;
+      }
+
+      .panel {
+        padding: 14px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .download-strip {
+        display: block;
+        padding: 14px;
+      }
+
+      .download-strip-text {
+        margin-bottom: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Official Govt Masthead -->
+  <div class="gov-masthead">
+    <div class="gov-strip">
+      <div class="gov-strip-inner">
+        <span>भारत सरकार • Government of India</span>
+        <span>Parivahan Sewa</span>
+      </div>
+    </div>
+
+    <div class="masthead-main">
+      <div class="ministry-brand">
+        <img src="MoRTH (1).png" alt="Ministry of Road Transport and Highways">
+        <div class="ministry-title">
+          <span class="gov-hi">सड़क परिवहन और राजमार्ग मंत्रालय</span>
+          <span class="gov-en">Ministry of Road Transport &amp; Highways</span>
+        </div>
+      </div>
+
+      <div class="partner-logos">
+        <img src="202412061445137587.svg" alt="Digital India">
+        <span class="partner-divider"></span>
+        <img src="20241009217618493.svg" alt="National Informatics Centre">
+      </div>
+    </div>
+    <div class="tricolor-bar"></div>
+  </div>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="portal-badge">Citizen Mobile Service</span>
+        <h1>mParivahan App</h1>
+        <p>
+          Access the mParivahan mobile application to digitally verify photographic challans, view vehicle registration details, and use driving licence and transport services.
+        </p>
+        <div class="meta-tags">
+          <span class="meta-tag">RC &amp; DL Virtual Docs</span>
+          <span class="meta-tag">e-Challan Verification</span>
+          <span class="meta-tag">Direct APK Download</span>
+        </div>
+      </div>
+
+      <div class="hero-action">
+        <a href="GITHUB_URL" class="btn-download" data-download-link="" download="">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download App
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <section class="panel">
+      <h2>mParivahan Services Overview</h2>
+      <div class="grid">
+        <div class="service-item">
+          <h3>Traffic Violation &amp; Challan Records</h3>
+          <p>Track traffic violations with photographic evidence, review pending or past challans, confirm payments, and download receipts.</p>
+        </div>
+        <div class="service-item">
+          <h3>Dispute Incorrect Traffic Violations</h3>
+          <p>Submit a grievance or appeal against incorrect traffic challans directly through the mParivahan mobile app.</p>
+        </div>
+        <div class="service-item">
+          <h3>Learner / Driving Licence Services</h3>
+          <p>Apply for learner and driving licences and check application status digitally from your mobile device.</p>
+        </div>
+        <div class="service-item">
+          <h3>Digital Documents via DigiLocker</h3>
+          <p>Carry and verify virtual Registration Certificate (RC) and Driving Licence (DL) records securely.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="download-strip">
+      <div class="download-strip-text">
+        <h3>Get the mParivahan App</h3>
+        <p>Direct download • Vehicle, DL &amp; Challan services</p>
+      </div>
+      <a href="GITHUB_URL" class="btn-download" data-download-link="" download="">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        Download App
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 • Ministry of Road Transport &amp; Highways • mParivahan Application Page
+  </footer>
+
+  <script>
+    const DIRECT_DOWNLOAD_URL = "GITHUB_URL";
+    document.querySelectorAll("[data-download-link]").forEach((el) => {
+      el.setAttribute("href", DIRECT_DOWNLOAD_URL);
+    });
+  </script>
+
+
+</body></html>
